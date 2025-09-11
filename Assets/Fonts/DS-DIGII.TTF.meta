@@ -1,0 +1,25 @@
+fileFormatVersion: 2
+guid: ef48658aa1f55864984ed8ea4ab60d00
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: DS-Digital
+  fontNames:
+  - DS-Digital
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 681731b30b824254ca80d30fc9dd3a4d, type: 3}
+  - {fileID: 12800000, guid: 8d501fadb28052b40991ef2200762852, type: 3}
+  - {fileID: 12800000, guid: ec66a6bea5cb13848a018f28e405ce97, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

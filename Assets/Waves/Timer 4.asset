@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ab4638d2cc0950439476c3a491a32de, type: 3}
+  m_Name: Timer 4
+  m_EditorClassIdentifier: 
+  enemyPrefab: {fileID: 5894396698193827819, guid: d1816f8c593f6c145862bc0051920391,
+    type: 3}
+  pathPrefab: {fileID: 1168151704359084517, guid: 3ac23264867da144ab40836abb94cd39,
+    type: 3}
+  timeBetweenSpawns: 0
+  spawnRandomFactor: 0
+  numberOfEnemies: 1
+  moveSpeed: 2

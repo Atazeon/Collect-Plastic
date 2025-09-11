@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ab4638d2cc0950439476c3a491a32de, type: 3}
+  m_Name: Shopping Bag 7
+  m_EditorClassIdentifier: 
+  enemyPrefab: {fileID: 5894396698193827819, guid: 07b9840e1a32a0842a6eb69600407e55,
+    type: 3}
+  pathPrefab: {fileID: 984723873229032275, guid: 8e60d53dd37d234489768a40241fae86,
+    type: 3}
+  timeBetweenSpawns: 0
+  spawnRandomFactor: 0
+  numberOfEnemies: 1
+  moveSpeed: 2
